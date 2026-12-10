@@ -327,7 +327,7 @@ These are conclusions from one data set and one small embedding model; see Limit
 
 ### Data
 
-[FinQA](https://github.com/czyssrs/FinQA) (Chen et al., EMNLP 2021), read at commit `0f16e28`, MIT licence.
+[FinQA](https://github.com/czyssrs/FinQA) (Chen et al., EMNLP 2021), read at commit `0f16e28`, MIT license.
 Each FinQA example is one question about one page of a company's financial report: the text before the table, one table, and the text after it.
 A file name such as `ETR/2016/page_23.pdf` gives the company's ticker, the report year and the page.
 For every question FinQA's annotators marked the evidence needed to answer it (`gold_inds`): table rows and sentences of that page.
@@ -337,7 +337,7 @@ For every question FinQA's annotators marked the evidence needed to answer it (`
 - **Evidence units:** FinQA's own ids. `text_j` is sentence j of the text before and after the table, `table_i` is row i of the table, and row 0 is the header.
 - **Cleaning:** FinQA keeps about 5,500 sentences that are a lone "."; they are left out of the pages. Six gold evidence units are dropped from their questions: five are such a ".", one has the invalid id `text_-1`. No question loses all its evidence. FinQA's text is lower-cased and tokenized (for example `$ 5735`); the table is taken in the same form (`table`, not `table_ori`), so text and table look alike.
 
-`python -m tachunk fetch` downloads the three split files and the licence at that commit and checks their SHA-256 (`tachunk/settings.py`); the downloads stay in `cache/` and are not part of this repository.
+`python -m tachunk fetch` downloads the three split files and the license at that commit and checks their SHA-256 (`tachunk/settings.py`); the downloads stay in `cache/` and are not part of this repository.
 `results/manifest.json` records the SHA-256 of the derived pages and questions, so a new run can show it used the same data.
 
 ### One rendering for every chunker
@@ -447,11 +447,11 @@ CI (`.github/workflows/ci.yml`) runs lint, the unit tests and `python -m tachunk
 
 My recent work focuses on numerical reliability for scientific machine learning ([`sciml-precision-audit`](https://github.com/zuhalsicim/sciml-precision-audit)) and formal SQL verification in Lean 4 ([`sql-rewrite-scorecard`](https://github.com/zuhalsicim/sql-rewrite-scorecard)). Full write-ups are at [zuhalsicimkaradavut.com](https://zuhalsicimkaradavut.com).
 
-## Sources and licences
+## Sources and licenses
 
-- Code in this repository: MIT, see `LICENSE`.
-- FinQA: Chen et al., *FinQA: A Dataset of Numerical Reasoning over Financial Data*, EMNLP 2021, <https://arxiv.org/abs/2109.00122>; data from <https://github.com/czyssrs/FinQA> at commit `0f16e28`, MIT licence (the repository's `LICENSE`, also reported by GitHub). This repository contains none of its text: the result files hold FinQA's question ids, page file names and evidence ids, and per-question scores.
-- `intfloat/multilingual-e5-small`: MIT licence on its card. Its card lists MS MARCO, whose terms are for non-commercial research, among its fine-tuning data; that does not matter for a benchmark, but should be checked before any commercial use. No weights are part of this repository.
+- Code in this repository: Apache-2.0, see `LICENSE`.
+- FinQA: Chen et al., *FinQA: A Dataset of Numerical Reasoning over Financial Data*, EMNLP 2021, <https://arxiv.org/abs/2109.00122>; data from <https://github.com/czyssrs/FinQA> at commit `0f16e28`, MIT license (the repository's `LICENSE`, also reported by GitHub). This repository contains none of its text: the result files hold FinQA's question ids, page file names and evidence ids, and per-question scores.
+- `intfloat/multilingual-e5-small`: MIT license on its card. Its card lists MS MARCO, whose terms are for non-commercial research, among its fine-tuning data; that does not matter for a benchmark, but should be checked before any commercial use. No weights are part of this repository.
 
 ## Related Verification & Scientific Computing Suites
 
