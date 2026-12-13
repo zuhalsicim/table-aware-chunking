@@ -2,7 +2,7 @@
 # PyTorch needs setuptools and filelock; the PyTorch CPU index has older builds with
 # known advisories (see DECISIONS.md, pip-audit).
 setuptools==84.2.1
-filelock>=4.3.0
+filelock>=4.3.3
 pytest==9.2.0
 ruff==0.17.6
 coverage==7.18.0
