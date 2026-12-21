@@ -1,3 +1,5 @@
+> **Archived note:** Active development moved into [invaria v1.1.0](https://github.com/zuhalsicim/invaria) (`safety.rag_sql_integrity`).
+
 # Table-aware chunking: does keeping tables whole help retrieval?
 
 [![PyPI](https://img.shields.io/pypi/v/table-aware-chunking.svg)](https://pypi.org/project/table-aware-chunking/)
