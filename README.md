@@ -3,6 +3,7 @@
 # Table-aware chunking: does keeping tables whole help retrieval?
 
 [![PyPI](https://img.shields.io/pypi/v/table-aware-chunking.svg)](https://pypi.org/project/table-aware-chunking/)
+[![Downloads](https://img.shields.io/pypi/dm/table-aware-chunking.svg)](https://pypi.org/project/table-aware-chunking/)
 [![Python 3.12+](https://img.shields.io/pypi/pyversions/table-aware-chunking.svg)](https://pypi.org/project/table-aware-chunking/)
 [![ci](https://github.com/zuhalsicim/table-aware-chunking/actions/workflows/ci.yml/badge.svg)](https://github.com/zuhalsicim/table-aware-chunking/actions/workflows/ci.yml)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
