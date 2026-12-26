@@ -37,6 +37,8 @@ benchmark = [
 Homepage = "https://zuhalsicimkaradavut.com/projects/table-aware-chunking/"
 Repository = "https://github.com/zuhalsicim/table-aware-chunking"
 Issues = "https://github.com/zuhalsicim/table-aware-chunking/issues"
+ORCID = "https://orcid.org/0009-0008-0228-3282"
+Website = "https://zuhalsicimkaradavut.com/"
 
 [project.scripts]
 tachunk = "tachunk.__main__:main"
